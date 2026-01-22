@@ -1,0 +1,23 @@
+:root {
+    /* 主色调 */
+    --primary-color: #3c8dbc;
+    --primary-hover: #367fa3;
+  
+    /* 辅助色 */
+    --secondary-color: #5da5d8;
+    --tertiary-color: #8fc1e3;
+  
+    /* 背景色 */
+    --light-background: #f0f4f8;
+    --dark-background: #2c3e50;
+  
+    /* 文字颜色 */
+    --primary-text: #333333;
+    --secondary-text: #666666;
+    --inverse-text: #ffffff;
+  
+    /* 状态色 */
+    --success-color: #4caf50;
+    --warning-color: #ff9800;
+    --error-color: #f44336;
+  }

@@ -1,0 +1,153 @@
+/* 操作按钮组 */
+.action-buttons {
+  margin: 16px 0;
+  display: flex;
+  gap: 12px;
+}
+
+.el-button {
+  border-radius: 6px;
+  padding: 10px 20px;
+  transition: all 0.2s ease;
+}
+
+/* 表格优化 */
+.evaluation-group-table {
+  margin-top: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.evaluation-group-table th {
+  background-color: #f8fafc !important;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.evaluation-group-table td {
+  padding: 12px 16px !important;
+}
+
+.evaluation-group-table ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.evaluation-group-table li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: #5c6b7a;
+  display: flex;
+  align-items: center;
+}
+
+.evaluation-group-table li:before {
+  content: "•";
+  color: #409eff;
+  margin-right: 8px;
+}
+
+/* 对话框优化 */
+.el-dialog {
+  border-radius: 12px !important;
+  max-width: 800px;
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid #eee;
+  padding: 20px 24px;
+}
+
+.el-dialog__title {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.el-dialog__body {
+  padding: 24px !important;
+}
+
+/* 标准行样式 */
+.criteria-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.criteria-row .el-form-item {
+  margin-bottom: 0;
+  flex: 1;
+}
+
+.criteria-row .el-select {
+  width: 240px;
+}
+
+/* 新建标准按钮 */
+.add-criteria-btn {
+  width: 100%;
+  margin-top: 12px;
+  border: 1px dashed #dcdfe6;
+  color: #606266;
+}
+
+/* 表单标签样式 */
+.el-form-item__label {
+  font-weight: 500;
+  color: #3c4a5a !important;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+  .el-dialog {
+    width: 90% !important;
+  }
+  
+  .criteria-row {
+    flex-direction: column;
+  }
+  
+  .criteria-row .el-select {
+    width: 100%;
+  }
+}
+
+/* 按钮颜色统一 */
+.el-button--primary {
+  background: #3c8dbc;
+  border-color: #367fa3;
+}
+
+.el-button--primary:hover {
+  background: #367fa3;
+  border-color: #316d8f;
+}
+
+/* 删除按钮样式 */
+.el-button--danger {
+  background: #f56c6c;
+  border-color: #f56c6c;
+}
+
+/* 图标间距调整 */
+.custom-icon {
+  margin-right: 8px !important;
+  font-size: 20px;
+  vertical-align: -2px;
+}
+
+/* 表格操作按钮 */
+.evaluation-group-table .el-button {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* 对话框底部按钮 */
+.dialog-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #eee;
+  text-align: right;
+}

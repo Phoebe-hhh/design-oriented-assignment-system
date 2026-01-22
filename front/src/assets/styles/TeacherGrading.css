@@ -1,0 +1,456 @@
+.TeacherGrading {
+min-height: 100vh;
+background-color: #f0f2f5;
+font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* 全局页头 */
+/* Header */
+.global-header {
+  background-color: #3c8dbc;
+  padding: 25px 30px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80px;
+}
+.system-title {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #ecf0f1;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.breadcrumb-item {
+  color: #555;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-item:hover {
+  color: #3498db;
+}
+
+.breadcrumb-item:not(:last-child)::after {
+  content: '/';
+  margin: 0 8px;
+  color: #999;
+}
+
+.breadcrumb-item.active {
+  color: #333;
+  font-weight: bold;
+}
+
+
+
+/* Sidebar Navigation */
+.el-menu-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.el-menu-item .custom-icon {
+  margin-right: 10px;
+  font-size: 22px;
+}
+
+.nav-aside {
+  background-color: #2c3e50;
+  min-height: 100vh;
+}
+
+.nav-aside .el-menu {
+  background-color: transparent;
+  border-right: none;
+}
+
+.nav-aside .el-menu-item {
+  font-weight: bold;
+  color: #ecf0f1;
+  padding: 12px 20px;
+}
+
+.nav-aside .el-menu-item:hover,
+.nav-aside .el-menu-item.is-active {
+  background-color: #2980b9;
+}
+
+.nav-aside .el-menu-item i {
+  font-size: 20px;
+  color: #ecf0f1;
+}
+
+.el-button {
+    border-radius: 6px;
+    padding: 10px 20px;
+    transition: all 0.2s ease;
+}
+/* 表格优化 */
+.evaluation-group-table {
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.evaluation-group-table th {
+    background-color: #f8fafc !important;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.evaluation-group-table td {
+    padding: 12px 16px !important;
+}
+
+.evaluation-group-table ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.evaluation-group-table li {
+    padding: 6px 0;
+    font-size: 14px;
+    color: #5c6b7a;
+    display: flex;
+    align-items: center;
+}
+  
+  .evaluation-group-table li:before {
+    content: "•";
+    color: #409eff;
+    margin-right: 8px;
+}
+
+/* 标准行样式 */
+.criteria-row {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  
+  .criteria-row .el-form-item {
+    margin-bottom: 0;
+    flex: 1;
+  }
+  
+  .criteria-row .el-select {
+    width: 240px;
+}
+/* 新建标准按钮 */
+.add-criteria-btn {
+    width: 100%;
+    margin-top: 12px;
+    border: 1px dashed #dcdfe6;
+    color: #606266;
+}
+  
+  /* 表单标签样式 */
+  .el-form-item__label {
+    font-weight: 500;
+    color: #3c4a5a !important;
+}
+/* 按钮颜色统一 */
+.TeacherGrading .el-button--primary {
+  background: #409eff;
+  border-color: #409eff;
+  color: #fff;
+  border-radius: 14px; /* 更像你截图那种圆润 */
+  transition: transform 0.08s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+/* hover */
+.TeacherGrading .el-button--primary:hover {
+  background: #3a8ee6;
+  border-color: #3a8ee6;
+}
+
+.TeacherGrading .el-button--primary:active {
+  background: #8fbef6;          /* 更浅的蓝，类似你截图 */
+  border-color: #8fbef6;
+  transform: translateY(1px);   /* “按下去” */
+  box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.12); /* 内阴影，像压下去 */
+}
+
+.TeacherGrading .el-button--primary:focus {
+  background: #8fbef6;
+  border-color: #8fbef6;
+  box-shadow: 0 0 0 4px rgba(64, 158, 255, 0.18);
+}
+  
+  /* 删除按钮样式 */
+  .el-button--danger {
+    background: #f56c6c;
+}
+
+/* 表格操作按钮 */
+.evaluation-group-table .el-button {
+    padding: 6px 12px;
+    font-size: 13px;
+}
+  
+  /* 对话框底部按钮 */
+  .dialog-footer {
+    padding: 16px 0px;
+    border-top: 1px solid #eee;
+    text-align: right;
+}
+
+
+
+/* ===============================
+   Dialog - Product style (like your 2nd screenshot)
+=============================== */
+.custom-dialog .el-dialog {
+  border-radius: 16px !important;
+  overflow: hidden;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.18);
+  max-width: 820px;
+}
+
+/* Header: bigger title + clean divider */
+.custom-dialog .el-dialog__header {
+  padding: 26px 28px;
+  border-bottom: 1px solid #eef2f6;
+  background: #fff;
+}
+
+.custom-dialog .el-dialog__title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: 0.2px;
+}
+.custom-dialog .dialog-header {
+padding: 18px 24px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #ebeef5;
+}
+
+/* close icon */
+.custom-dialog .el-dialog__headerbtn {
+  top: 18px;
+  right: 18px;
+}
+.custom-dialog .el-dialog__close {
+  font-size: 20px;
+  color: #9aa4b2;
+}
+.custom-dialog .el-dialog__close:hover {
+  color: #111827;
+}
+
+/* Body spacing */
+.custom-dialog .el-dialog__body {
+  padding: 22px 28px 8px !important;
+  background: #fff;
+}
+:deep(.el-dialog__body) {
+  padding: 0px 28px;
+   max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* Form look */
+.custom-dialog .el-form-item {
+  margin-bottom: 18px;
+}
+.custom-dialog .el-form-item__label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151 !important;
+  padding-bottom: 6px;
+}
+
+/* Inputs: thicker, softer */
+.custom-dialog .el-input__inner,
+.custom-dialog .el-textarea__inner {
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid #e5eaf0;
+  background: #fff;
+  transition: all .2s ease;
+}
+.custom-dialog .el-textarea__inner {
+  min-height: 110px;
+  padding: 12px 14px;
+}
+.custom-dialog .el-input__inner:focus,
+.custom-dialog .el-textarea__inner:focus {
+  border-color: #409eff;
+  box-shadow: 0 0 0 4px rgba(60, 141, 188, 0.12);
+}
+
+/* Select dropdown same style */
+.custom-dialog .el-select .el-input__inner {
+  height: 44px;
+}
+
+/* “row” layout: more breathable */
+.custom-dialog .criteria-row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+.custom-dialog .criteria-row .el-form-item {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+/* Add button (dashed, full width) */
+.custom-dialog .add-criteria-btn,
+.custom-dialog .el-button--text {
+  font-weight: 600;
+}
+.custom-dialog .add-criteria-btn {
+  width: 100%;
+  margin-top: 10px;
+  border: 1px dashed #d7dee8;
+  border-radius: 10px;
+  padding: 12px;
+  color: #4b5563;
+  background: #fafbfc;
+}
+.custom-dialog .add-criteria-btn:hover {
+  border-color: #409eff;
+  color: #409eff;
+  background: rgba(60, 141, 188, 0.06);
+}
+
+/* Footer: fixed-style action area */
+.custom-dialog .dialog-footer {
+  border-top: 1px solid #eef2f6;
+  background: #fff;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Buttons: more modern */
+.custom-dialog .el-button {
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+}
+.custom-dialog .el-button--primary {
+  background: #409eff;
+}
+.custom-dialog .el-button--primary:hover {
+  background: #8fbef6;
+  border-color: #8fbef6;
+}
+.custom-dialog .el-button--danger {
+  background: #ef4444;
+  border-color: #ef4444;
+}
+.custom-dialog .el-button--danger:hover {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+/* Make overlay softer (optional) */
+.el-overlay {
+  backdrop-filter: blur(4px);
+}
+/* Criteria card list */
+.custom-dialog .criterion-card {
+  border: 1px solid #eef2f6;
+  border-radius: 12px;
+  padding: 14px 14px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  background: #fff;
+}
+
+.custom-dialog .criterion-name {
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.custom-dialog .criterion-desc {
+  color: #4b5563;
+}
+
+.custom-dialog .criterion-card__left {
+  flex: 1;
+  min-width: 0;
+}
+
+.custom-dialog .criterion-card__actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* ===== Dialog Form Sections (like screenshot #2) ===== */
+.custom-dialog .dialog-section {
+  padding: 14px 0 6px;
+  border-bottom: 1px solid #eef2f6;
+  margin-bottom: 14px;
+}
+
+.custom-dialog .dialog-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.custom-dialog .section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: none;
+  letter-spacing: .2px;
+  margin-bottom: 10px;
+}
+
+/* two-column grid for form items */
+.custom-dialog .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 16px;
+}
+
+.custom-dialog .form-grid .el-form-item {
+  margin-bottom: 0;
+}
+
+/* full-width item in grid */
+.custom-dialog .grid-span-2 {
+  grid-column: 1 / -1;
+}
+
+/* inline hint text */
+.custom-dialog .hint-text {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 6px;
+}
+
+/* ✅ only for those 2 buttons */
+.custom-dialog .criteria-action-btn.el-button {
+  margin-left: 0 !important;   /* 干掉你看到的 12px */
+  margin-top: 10px;            /* 你想要的上下间距自己定 */
+  width: 100%;                 /* 让它像第二张图那种整条按钮 */
+  display: block;
+}
+

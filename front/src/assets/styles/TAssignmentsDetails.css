@@ -1,0 +1,442 @@
+.TAssignmentsDetails {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+/* Header */
+.global-header {
+  background-color: #3c8dbc;
+  padding: 25px 30px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80px;
+}
+.system-title {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #ecf0f1;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.breadcrumb-item {
+  color: #555;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-item:hover {
+  color: #3498db;
+}
+
+.breadcrumb-item:not(:last-child)::after {
+  content: '/';
+  margin: 0 8px;
+  color: #999;
+}
+
+.breadcrumb-item.active {
+  color: #333;
+  font-weight: bold;
+}
+
+
+
+/* Sidebar Navigation */
+.el-menu-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.el-menu-item .custom-icon {
+  margin-right: 10px;
+  font-size: 22px;
+}
+
+.nav-aside {
+  background-color: #2c3e50;
+  min-height: 100vh;
+}
+
+.nav-aside .el-menu {
+  background-color: transparent;
+  border-right: none;
+}
+
+.nav-aside .el-menu-item {
+  font-weight: bold;
+  color: #ecf0f1;
+  padding: 12px 20px;
+}
+
+.nav-aside .el-menu-item:hover,
+.nav-aside .el-menu-item.is-active {
+  background-color: #2980b9;
+}
+
+.nav-aside .el-menu-item i {
+  font-size: 20px;
+  color: #ecf0f1;
+}
+
+.logout-button {
+  margin-left: auto;
+}
+
+.back-button {
+  background-color: #409eff; /* Element UI 默认蓝色 */
+  color: white;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 8px 15px;
+  transition: all 0.3s;
+}
+
+.back-button:hover {
+  background-color: #66b1ff;
+}
+
+
+
+/* 主内容区域 */
+
+.page-desc {
+  font-size: 13px;
+  color: #909399;
+  margin-bottom: 16px;
+}
+
+/* 主卡片样式 */
+.assignment-card, .submission-card, .score-card {
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+/* 作业详情头部 */
+.assignment-card {
+  background: linear-gradient(135deg, #ffffff, #f9fbff);
+  border-left: 4px solid #409eff;
+  box-shadow: 0 6px 20px rgba(64, 158, 255, 0.08);
+}
+.assignment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.assignment-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.assignment-deadline {
+  font-size: 13px;
+  color: #409eff;
+}
+
+
+.assignment-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.assignment-description {
+  font-size: 14px;
+  color: #606266;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+.score-card {
+  background: #fdfefe;
+}
+
+.module-hint {
+  font-size: 13px;
+  color: #909399;
+  margin-bottom: 8px;
+}
+.submission-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+
+/* 卡片标题 */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* 筛选栏样式 */
+.filter-bar {
+  background: #f9fafb;
+  padding: 12px 16px;
+  border-radius: 8px;
+}
+
+
+.el-select, .el-radio-group {
+  font-size: 14px;
+  width: 200px; /* 调整宽度 */
+}
+
+/* 表格样式 */
+.el-table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+
+/* 表格列的标题样式 */
+.el-table-column {
+  padding: 10px;
+  text-align: center;
+}
+
+/* 按钮样式 */
+.el-button {
+  font-size: 14px;
+  padding: 10px 15px;
+}
+
+/* 选择框和输入框 */
+.el-select, .el-radio-group {
+  font-size: 14px;
+}
+
+
+.chart-container {
+  width: 100%;
+  height: 300px;  /* 设置合适的高度 */
+
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.content-container {
+  max-height: 120px;  /* 可根据需求自行调整 */
+  overflow-y: auto;   /* 当内容超过最大高度时出现滚动条 */
+  /* 如果需要避免文字折行，可以设置 white-space: nowrap; 并加上 text-overflow 等样式 */
+  white-space: pre-wrap; /* 使得代码或多行文本可以正常换行 */
+}
+
+
+/*评分*/
+.el-tooltip .el-icon {
+  cursor: help; /* 鼠标悬停时显示帮助光标 */
+  margin-left: 8px; /* 保持图标和标签的距离 */
+}
+
+.el-tooltip .el-icon question {
+  font-size: 16px; /* 调整图标大小 */
+  vertical-align: middle; /* 垂直对齐 */
+}
+
+.el-table th {
+  background-color: #fafafa;
+  color: #606266;
+  font-weight: 500;
+}
+.el-table .el-button--mini {
+  border-radius: 6px;
+}
+
+
+/* ========== Unified Card Header (with background) ========== */
+.el-card {
+  border-radius: 12px;
+}
+
+/* 让 el-card header/body 能撑满圆角 */
+.el-card__body {
+  padding: 0 !important; /* 关键：我们自己控制 padding */
+}
+
+/* 统一的卡片：外层内容区 padding */
+.card-body {
+  padding: 18px 0px;
+}
+
+/* 顶部标题栏 */
+.card-header-bg {
+  background: #f5f7fa;
+  padding: 14px 18px;
+  border-bottom: 1px solid #ebeef5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* 标题栏左侧：标题 + 说明 */
+.card-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0; /* 防止挤爆 */
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #303133;
+  line-height: 1.2;
+}
+
+.card-subtitle {
+  font-size: 12px;
+  color: #909399;
+  line-height: 1.2;
+}
+
+/* 标题栏右侧按钮 */
+.card-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* 内容区分割的小间距（可选） */
+.section-gap {
+  padding: 12px 20px 0;
+}
+
+/* ===== Flat Grading Dialog ===== */
+
+.dialog-header-simple {
+  font-size: 20px;
+  font-weight: 700;
+  padding: 16px 20px;
+  background: #f5f7fa;
+  border-bottom: 1px solid #ebeef5;
+}
+
+/* Section */
+.section {
+  padding: 12px 4px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #303133;
+  margin-bottom: 8px;
+}
+
+.section-hint {
+  font-size: 13px;
+  color: #606266;
+}
+
+/* Score area emphasis */
+.score-section {
+  background: #fafbfc;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+/* Score group */
+.score-group {
+  margin-bottom: 16px;
+}
+
+.score-group-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.score-group-desc {
+  font-size: 12px;
+  color: #909399;
+  margin-bottom: 8px;
+}
+
+/* 限制 dialog 高度 */
+.grading-dialog-scroll .el-dialog {
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header 固定（你已有） */
+.grading-dialog-scroll .el-dialog__header {
+  flex-shrink: 0;
+}
+
+/* Footer 固定 */
+.grading-dialog-scroll .el-dialog__footer {
+  flex-shrink: 0;
+}
+
+/* 👇 重点：Body 滚动 */
+.dialog-scroll-body {
+  max-height: calc(80vh - 160px); /* 扣掉 header + footer */
+  overflow-y: auto;
+  padding-right: 6px; /* 给滚动条留空间 */
+}
+.score-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.score-label {
+  min-width: 120px;   /* 你可以调：100 / 120 / auto */
+  font-weight: 500;
+  color: #606266;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.help-icon {
+  font-size: 16px;
+  color: #909399;
+  cursor: pointer;
+}
+.submission-block {
+  margin-top: 12px;
+}
+
+.block-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #606266;
+  margin-bottom: 8px;
+}
+
+/* Actions 按钮强制一行显示 */
+.action-buttons {
+display: flex;
+display: flex;
+  align-items: center;
+  gap: 8px;              /* 按钮之间的间距 */
+  flex-wrap: nowrap;     /* 🚫 不允许换行 */
+  white-space: nowrap;   
+}
+
+.action-buttons .el-button--mini {
+  padding: 6px 10px;
+}
